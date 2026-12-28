@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="416" viewBox="0 0 1120 416" role="img" aria-labelledby="title desc">
+  <title id="title">掉分练习赛 · 队长让回放队员检查第三条记录</title>
+  <desc id="desc">两局各扣一百分。重连后，两份结算重复到达，旧实现把一千分扣到六百分。修复后两次重发都保留八百分。</desc>
+  <style>
+    text { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #f6f5ee; font-weight: 700 }
+    .mono { font-family: Consolas, "Liberation Mono", monospace; font-weight: 700 }
+    .lime { fill: #c0ff38 }
+    .red { fill: #ff8778 }
+    .muted { fill: #b0b7bd }
+  </style>
+  <rect width="1120" height="416" rx="20" fill="#101214"/>
+  <path d="M531 36V380" stroke="#363a3c" stroke-width="2"/>
+  <g transform="translate(40 40)">
+    <rect width="54" height="54" rx="13" fill="#c0ff38"/>
+    <path d="M11 23v8m8-14v20m8-30v40m8-30v20m8-14v8" stroke="#101214" stroke-linecap="round" stroke-width="4"/>
+    <text x="72" y="37" class="lime" font-size="28">xQc-CN → 回放组</text>
+    <text y="136" font-size="43">回放，倒回第三条。</text>
+    <text y="201" font-size="43">A17 都结过账了，</text>
+    <text y="270" class="lime" font-size="53" font-weight="900">谁又扣它一百？</text>
+    <text y="335" class="muted" font-size="22">掉分练习赛　/　主 Agent 派单实录</text>
+  </g>
+  <g transform="translate(576 0)">
+    <g font-size="22">
+      <path d="M0 63h33" fill="none" stroke="#c0ff38" stroke-width="5"/>
+      <text x="45" y="71">修复后</text>
+      <path d="M154 63h33" fill="none" stroke="#ff8778" stroke-width="5" stroke-dasharray="8 5"/>
+      <text x="199" y="71">修复前</text>
+      <text x="504" y="71" text-anchor="end" class="muted">积分</text>
+    </g>
+    <rect x="257" y="106" width="258" height="230" rx="12" fill="#1e2225"/>
+    <text x="386" y="139" font-size="20" text-anchor="middle" class="muted">重连后重复结算</text>
+    <g stroke="#474d50" stroke-dasharray="3 6">
+      <path d="M12 138H243M12 226H418M12 314H418"/>
+    </g>
+    <path d="M211 226L311 270 411 314" stroke="#ff8778" stroke-width="5" stroke-dasharray="10 8" fill="none"/>
+    <path d="M11 138L111 182 211 226H411" stroke="#c0ff38" stroke-width="5" fill="none" stroke-linejoin="round"/>
+    <g fill="#c0ff38" stroke="#101214" stroke-width="3">
+      <circle cx="11" cy="138" r="8"/><circle cx="111" cy="182" r="8"/><circle cx="211" cy="226" r="8"/>
+      <circle cx="311" cy="226" r="8"/><circle cx="411" cy="226" r="8"/>
+    </g>
+    <g fill="#ff8778" stroke="#101214" stroke-width="3">
+      <circle cx="311" cy="270" r="8"/><circle cx="411" cy="314" r="8"/>
+    </g>
+    <g font-size="27">
+      <text x="0" y="120" class="mono">1000</text>
+      <text x="100" y="164" class="mono">900</text>
+      <text x="197" y="207" class="mono">800</text>
+      <text x="430" y="237" class="mono lime" font-size="38">800</text>
+      <text x="430" y="325" class="mono red" font-size="38">600</text>
+    </g>
+    <g font-size="23" text-anchor="middle">
+      <text x="14" y="375" class="muted">起分</text>
+      <text x="111" y="375" class="mono">A17</text><text x="211" y="375" class="mono">B42</text>
+      <text x="311" y="375" class="mono">A17</text><text x="411" y="375" class="mono">B42</text>
+    </g>
+  </g>
+</svg>

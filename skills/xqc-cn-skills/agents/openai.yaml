@@ -1,0 +1,4 @@
+interface:
+  display_name: "xQc-CN-skills"
+  short_description: "让主 Agent 用中文 xQc 的口吻带队，分派任务、追问证据并亲自复验"
+  default_prompt: "用 $xqc-cn-skills 带两名子 Agent 修自带的掉分练习赛。明明只输了两把，怎么扣了四百分？只改临时副本。"
